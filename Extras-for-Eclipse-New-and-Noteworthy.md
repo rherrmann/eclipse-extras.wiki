@@ -1,4 +1,4 @@
-# Extras for Eclipse New and Noteworthy
+# Extras for Eclipse Changelog
 
 ## Installation
 
@@ -14,17 +14,21 @@ In the Eclipse main menu, click _Help > Install New Software…_, then enter the
 
 
 ## List of Changes
-##### 2016-03-11 JUnit Status Bar
+##### March 2016 
+###### JUnit Status Bar
 A new context menu entry allows to change the _Activate on Failures Only_ preference of the JUnit view directly from the status bar. [#24](https://github.com/rherrmann/eclipse-extras/issues/24)
 
-##### 2016-03-10 Launch Dialog
+###### Launch Dialog
 The _Run_ menu now has a _Start Launch Configuration..._ entry that opens the launch dialog. [#31](https://github.com/rherrmann/eclipse-extras/issues/31)
 
-##### 2016-02-15 Launch Dialog
-A context menu entry allows to terminate all running instances of the selected launch configuration(s) [#32](https://github.com/rherrmann/eclipse-extras/issues/32)
+##### February 2016
+###### Launch Dialog
+* A context menu entry allows to terminate all running instances of the selected launch configuration(s) [#32](https://github.com/rherrmann/eclipse-extras/issues/32)
+* Distinguish same launch config names among different projects. [#34](https://github.com/rherrmann/eclipse-extras/issues/34)
 
-##### 2016-02-15 Other
+###### Other
 The <kbd>Alt+Del</kbd> command to delete the currently edited (workspace) file is now able to also delete files from the local file system [#30](https://github.com/rherrmann/eclipse-extras/issues/30)
 
-##### 2016-02-12 Launch Dialog
-Distinguish same launch config names among different projects. [#34](https://github.com/rherrmann/eclipse-extras/issues/34)
+###### Bugfixes
+* [Launch Clean up] Do not remove launch configurations that are stored in the workspace [#43](https://github.com/rherrmann/eclipse-extras/issues/43)
+* [Launch Dialog] Renaming a launch configuration leads to an error [#38](https://github.com/rherrmann/eclipse-extras/issues/38)
